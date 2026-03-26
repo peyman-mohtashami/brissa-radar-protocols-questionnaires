@@ -82,7 +82,7 @@
         "field_name": "nightdrinking_units",
         "form_name": "nightdrinking",
         "section_header": "",
-        "field_type": "radio",
+        "field_type": "matrix-radio",
         "field_label": "How many units?",
         "select_choices_or_calculations": 
         [
@@ -133,7 +133,7 @@
         "field_name": "nightdrinking_recall",
         "form_name": "nightdrinking_check_option1",
         "section_header": "",
-        "field_type": "radio",
+        "field_type": "matrix-radio",
         "field_label": "How well do you remember?",
         "select_choices_or_calculations": 
         [

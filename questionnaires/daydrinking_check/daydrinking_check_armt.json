@@ -94,7 +94,7 @@
         "field_name": "daydrinking_units", 
         "form_name": "daydrinking_check", 
         "section_header": "", 
-        "field_type": "radio", 
+        "field_type": "matrix-radio",
         "field_label": "Number of Standard Units", 
         "select_choices_or_calculations": 
         [
@@ -145,7 +145,7 @@
         "field_name": "daydrinking_recall", 
         "form_name": "daydrinking_check", 
         "section_header": "", 
-        "field_type": "radio", 
+        "field_type": "matrix-radio",
         "field_label": "How well do you remember?", 
         "select_choices_or_calculations": 
         [
